@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Node
+node_modules
+npm-packages-offline-cache
+.npm
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist
+build
+.next
+.nuxt
+out
+tmp
+temp
+
+# WordPress / PHP
+wp-content/uploads
+wp-content/cache
+.phpunit.result.cache
+vendor
+composer.lock
+
+# Env / secrets
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Editor / OS
+.idea
+.vscode
+*.swp
+*.swo
+.fleet
+.fleetSettings
+
+# Tailwind cache
+.tailwindcache
+
+# Misc
+coverage
+.eslintcache
+.parcel-cache
+
