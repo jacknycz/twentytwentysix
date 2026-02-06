@@ -9,7 +9,7 @@
 	</div>
 
 	<h3 class="text-2xl sm:text-3xl leading-relaxed font-light" data-motion-item>
-		which means i'm a product designer + front-end engineer focused on ai-powered, motion-driven interfaces
+		I'm Jack Nycz and I'm a product designer + front-end engineer focused on AI-powered, motion-driven interfaces
 	</h3>
 	<p class="text-sm font-light sm:text-base leading-relaxed" data-motion-item>
 		AI said "digital designer" was boring and you guys keep changing all the job titles

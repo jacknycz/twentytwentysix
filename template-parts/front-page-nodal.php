@@ -1,7 +1,7 @@
 <!-- NODAL SECTION -->
  <div class="flex mt-48 w-full items-center justify-center" data-motion-section>
 	<h2 class="text-3xl sm:text-4xl lg:text-5xl font-light tracking-tight text-slate-400">
-		my projects
+		My projects
 	</h2>
 </div>
 	
@@ -29,30 +29,30 @@
 							Nodal
 						</h2>
 						<p class="text-sm uppercase tracking-[0.22em] text-slate-300/80">
-							A visual thinking tool for ideas, stories, and AI Assisted Creativity
+							A visual thinking tool for ideas, stories, and AI-assisted creativity
 						</p>
 					</div>
 
 					<p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-						Nodal is a full on product I designed and built from scratch out of boards, nodes, journeys, story mode,
-						ai integration, templates, branding, and motion-driven ux. You can try it.
+						Nodal is a full-on product I designed and built from scratch out of boards, nodes, journeys, story mode,
+						AI integration, templates, branding, and motion-driven UX. You can try it.
 					</p>
 
 					<div class="flex flex-wrap gap-2 pt-2">
 						<span class="rounded-full border border-slate-500/40 bg-slate-500/10 px-3 py-1 text-xs uppercase tracking-wide text-slate-200">
-							product design
+							Product design
 						</span>
 						<span class="rounded-full border border-slate-500/40 bg-slate-500/10 px-3 py-1 text-xs uppercase tracking-wide text-slate-200">
-							ux/ui
+							UX/UI
 						</span>
 						<span class="rounded-full border border-slate-500/40 bg-slate-500/10 px-3 py-1 text-xs uppercase tracking-wide text-slate-200">
-							front-end engineering
+							Front-end engineering
 						</span>
 						<span class="rounded-full border border-slate-500/40 bg-slate-500/10 px-3 py-1 text-xs uppercase tracking-wide text-slate-200">
-							ai integration
+							AI integration
 						</span>
 						<span class="rounded-full border border-slate-500/40 bg-slate-500/10 px-3 py-1 text-xs uppercase tracking-wide text-slate-200">
-							branding + motion design
+							Branding + motion design
 						</span>
 					</div>
 
@@ -61,14 +61,14 @@
 							href="https://jacknycz.me/work/nodal/"
 							class="inline-flex items-center justify-center rounded-xs border border-slate-400/70 px-5 py-2 text-sm font-medium text-slate-200 hover:bg-[#00cff5] visited:text-slate-200 hover:text-black transition-colors duration-200"
 						>
-							view case study
+							View Case Study
 						</a>
 						<a
 							href="https://nodalapp.com"
 							target="_blank"
 							class="inline-flex items-center justify-center rounded-xs bg-slate-500 px-5 py-2 text-sm font-medium text-slate-950 visited:text-slate-950 hover:bg-slate-400 transition-colors duration-200"
 						>
-							visit nodal
+							Visit Nodal
 						</a>
 					</div>
 

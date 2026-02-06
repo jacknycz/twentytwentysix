@@ -42,11 +42,13 @@
 				<!-- Right: 3/5 video -->
 				<div class="lg:col-span-3">
 					<div class="relative w-full overflow-hidden bg-slate-900 shadow-2xl">
-						<img
-							src="<?php echo esc_url( get_template_directory_uri() . '/ui/case-study-dashboard.png' ); ?>"
-							alt="NFHS case study dashboard"
-							class="block w-full h-full object-cover"
-						/>
+						<div class="relative w-full overflow-hidden bg-black">
+							<img
+								src="<?php echo esc_url( get_template_directory_uri() . '/ui/the-network.png' ); ?>"
+								alt="NFHS case study dashboard"
+								class="block w-full h-full object-cover"
+							/>
+						</div>
 					</div>
 				</div>
 			</div>

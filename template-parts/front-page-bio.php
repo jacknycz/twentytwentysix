@@ -8,15 +8,19 @@
 					</h2>
 
 					<p class="text-lg text-slate-200 leading-relaxed">
-						i’m a product designer and front-end developer with a focus on motion design who builds real things but still loves that edgy new tech stuff. i started on the dev side, moved into design, and spent the last ~15 years living at the intersection product design and development.
+						I’m a product designer and front-end developer with a focus on motion design who builds real things but still loves that edgy new tech stuff. I started on the dev side, moved into design, and spent the last ~15 years living at the intersection of product/UX design and development (AI-powered experiences are the latest frontier). The titles have changed along the way, but I'm a problem solver. I love to design and build real things that are nice to use and could maybe - just maybe - make you crack a smile.
 					</p>
 
 					<p class="text-lg text-slate-200 leading-relaxed">
-						i cut my teeth at a wordpress shop in atlanta, where i slowly but surely talked my way into design work. turns out that worked out pretty well. since then, i’ve been designing and building products end-to-end: UX, UI, design systems, front-end architecture, and now AI-powered experiences.
+						I cut my teeth at a WordPress development shop in Atlanta some time ago, where I slowly but surely talked my way into design work. Turns out that worked out pretty well. Since then, I’ve gotten to design and build products end-to-end: UX, UI, design systems, front-end architecture, and now AI-powered experiences.
 					</p>
 
 					<p class="text-lg text-slate-200 leading-relaxed">
-						I love motion design and with nodal I really got to focus on it. i care about clarity, craft, and momentum. based in seattle. always building something or touching grass with my partner shelby, our dog presley, and our cat naava.
+						I love motion design and with Nodal I really got to focus on it. I care about clarity, craft, and momentum. There's a really nice feeling when you can make something move in a way that feels natural and intentional - when it actually 'snaps' into place. 
+					</p>
+
+					<p class="text-lg text-slate-200 leading-relaxed">
+						Based in Seattle (en route to Savannah in spring 2026). Always building something or touching grass with my partner Shelby, our dog Presley, and our cat Naava.
 					</p>
 
 					<div class="flex flex-wrap gap-4 pt-4">
